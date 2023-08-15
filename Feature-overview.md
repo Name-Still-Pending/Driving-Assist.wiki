@@ -7,4 +7,34 @@ Sistem je sestavljen iz modulov, ki med sabo komunicirajo prek [https://kafka.ap
 3. visualization: Prikaz sličic, procesiranje in izris označb, zvočna opozorila.
 
 ## Namestitev
-
+### 1. Linux
+1. Ustvarite Python navidezno okolje (verzija 3.11+).
+    ```
+    python -m venv <path/to/new/venv>
+    ```
+2. Aktivirajte okolje:
+    ```
+    <path/to/new/venv>/bin/activate
+    ```
+3. Namestite potrebne pakete:
+    ```
+    pip install -r requirements.txt
+    ```
+    Če to ne deluje, poskusite:
+    ```
+    pip3 install -r requirements.txt
+    ```
+4. Ustvarite Kafka image za Docker (poskrbite, da imate Docker nameščen in da storitev teče):
+    ```
+    sudo docker-compose build
+    ```
+5. Zaženite Docker vsebnike (Kafka, Zookeeper, Redis, Prometheus, Grafana):
+    ```
+    sudo docker-compose up
+    ```
+5. Zaženite python skripte:
+    ```
+    python object_detection/detection.py
+    python video_provider/video_provider.py
+    python visualization/visualization.py
+    ```
