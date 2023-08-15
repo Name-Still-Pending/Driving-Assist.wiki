@@ -28,13 +28,21 @@ Sistem je sestavljen iz modulov, ki med sabo komunicirajo prek [https://kafka.ap
     ```
     sudo docker-compose build
     ```
-5. Zaženite Docker vsebnike (Kafka, Zookeeper, Redis, Prometheus, Grafana):
+## Uporaba
+1. Zaženite Docker vsebnike (poskrbite, da imate Docker nameščen in da storitev teče).
+
+    Linux:
     ```
     sudo docker-compose up
     ```
-5. Zaženite python skripte:
+    Windows:
+    ```
+    docker-compose up
+    ```
+2. Zaženite python skripte:
     ```
     python object_detection/detection.py
     python video_provider/video_provider.py
     python visualization/visualization.py
     ```
+3. V terminalu, kjer teče skripta visualization.py, sledite prikazanemu izbirnemu meniju, da spremenite učinke na posnetku.
