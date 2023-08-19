@@ -13,10 +13,16 @@ Sistem je sestavljen iz modulov, ki med sabo komunicirajo prek [https://kafka.ap
     python -m venv <path/to/new/venv>
     ```
 2. Aktivirajte okolje:
+    * Linux:
     ```
     <path/to/new/venv>/bin/activate
     ```
-3. Namestite potrebne pakete:
+    * Windows (uporabite navaden terminal, ne PowerShell):
+    ```
+    <path/to/new/venv>/bin/Activate
+    ```
+3. Klonirajte repozitorij in se premaknite vanj.
+4. Namestite potrebne pakete:
     ```
     pip install -r requirements.txt
     ```
@@ -24,9 +30,14 @@ Sistem je sestavljen iz modulov, ki med sabo komunicirajo prek [https://kafka.ap
     ```
     pip3 install -r requirements.txt
     ```
-4. Ustvarite Kafka image za Docker (poskrbite, da imate Docker nameščen in da storitev teče):
+5. Zgradite Kafka image za Docker (poskrbite, da imate Docker nameščen in da storitev teče):
+    * Linux:
     ```
     sudo docker-compose build
+    ```
+    * Windows:
+    ```
+    docker-compose up
     ```
 ## Uporaba
 1. Zaženite Docker vsebnike (poskrbite, da imate Docker nameščen in da storitev teče).
