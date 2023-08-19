@@ -1,4 +1,7 @@
-# object_recognition
+## Okvirno delovanje
+* Program v zanki čaka na sporočilo Kafke, da je na voljo nova sličica za obdelavo.
+* Sličico prenese z Redisa in nad njo opravi prepoznavo objektov z modeli YOLOv5 (s).
+* Prepoznave zakodira v JSON format in jih pošlje prek Kafke.
 ## Pretvorba izvorne kode
 * Ker Prepoznava deluje veliko počasneje od branja videa, je treba zavreči stara obvestila o novih okvirjih.
 * Pred na začetku vsake zanke se kliče metoda Kafka odjemalca (seek_to_end)
