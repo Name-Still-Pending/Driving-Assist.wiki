@@ -8,6 +8,7 @@ Sistem deluje z uporabo računalniške prepoznave objektov. Zaznava prometne zna
 ## Funkcionalne zahteve
 * Kamera s širokokotnim objektivom
 * Dovolj zmogljiv računalnik
+* Docker
 
 
 
