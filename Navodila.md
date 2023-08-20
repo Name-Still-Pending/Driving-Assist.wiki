@@ -48,5 +48,7 @@
     python video_provider/video_provider.py
     python visualization/visualization.py
     ```
-## Nastavljanje učinkov videa:
+## Nastavljanje učinkov videa
 1. V terminalu, kjer teče skripta visualization.py, sledite prikazanemu izbirnemu meniju, da spremenite učinke na posnetku.
+## Nastavljanje stanja voznika
+1. V terminalu, kjer teče skripta detection.py, sledite prikazanemu izbirnemu meniju.
